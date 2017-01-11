@@ -1,5 +1,3 @@
-[奇舞团](https://t.75team.com/video)
-
 # CSS部分
 ## 层叠、继承、css单位
 * css选择器权重
@@ -9,7 +7,6 @@
 |#nav .list li a:link| 0   |   1    | 2       |2       | 122  |
 |.hd ul.links a      | 0   |   0    | 2       |2       |  22  |
 伪元素伪类参考http://www.alloyteam.com/2016/05/summary-of-pseudo-classes-and-pseudo-elements/
-***
 
 ## 文本样式
 * font-family: 英文字体放在中文字体前，最后放通用族
